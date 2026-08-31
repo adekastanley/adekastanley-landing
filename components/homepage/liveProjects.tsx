@@ -15,7 +15,7 @@ const liveProjects = [
 		url: "https://hscgroup.org/",
 	},
 	{
-		title: "Technology for everyone foundation",
+		title: "Technology for empowerment foundation",
 		description: "Fullstack - Nextjs 16, Tailwind CSS, Motion, sqlite.   ",
 		url: "https://t4ef.org//",
 	},
