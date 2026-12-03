@@ -31,6 +31,12 @@ const liveProjects = [
       "Fullstack -  Vite + React · TypeScript · Tailwind CSS · shadcn/ui · motion · Wordpress",
     url: "https://amosmagajifoundation.org/",
   },
+  {
+    title: "Tagly - Explore your city",
+    description:
+      "V1 - Capacitor, react, node. V2 - Flutter, Postgres, Fastapi, Nextjs",
+    url: "https://exploretagly.app/",
+  },
 ];
 
 export default function LiveProjects() {
