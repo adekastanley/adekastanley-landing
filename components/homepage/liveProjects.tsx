@@ -14,13 +14,13 @@ const liveProjects = [
     description: "Fullstack - Nextjs 16, Tailwind CSS, Motion, SQLITE.  ",
     url: "https://hscgroup.org/",
   },
+  //   {
+  //     title: "Technology for empowerment foundation",
+  //     description: "Fullstack - Nextjs 16, Tailwind CSS, Motion, sqlite.   ",
+  //     url: "https://t4ef.org//",
+  //   },
   {
-    title: "Technology for empowerment foundation",
-    description: "Fullstack - Nextjs 16, Tailwind CSS, Motion, sqlite.   ",
-    url: "https://t4ef.org//",
-  },
-  {
-    title: "AGM landing page",
+    title: "AGM website",
     description:
       "Fullstack -  Vite + React · TypeScript · Tailwind CSS · shadcn/ui · motion · Wordpress",
     url: "https://amosgwamnamagaji.com/",
@@ -36,6 +36,12 @@ const liveProjects = [
     description:
       "V1 - Capacitor, react, node. V2 - Flutter, Postgres, Fastapi, Nextjs",
     url: "https://exploretagly.app/",
+  },
+  {
+    title: "Cherryfield school ",
+    description:
+      "Fullstack -  Nextjs· TypeScript · Tailwind CSS · shadcn/ui · motion ",
+    url: "https://cherryfieldschools.com/",
   },
 ];
 
