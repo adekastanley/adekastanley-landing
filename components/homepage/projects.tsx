@@ -18,7 +18,7 @@ const projects = [
   },
   {
     title: "Stride",
-    description: "School managment  ERP",
+    description: "School managment  System",
     stack: "Next Js · Flutter · FAST API · Postgres",
     role: "Mobile | web | database | api",
     featured: true,
